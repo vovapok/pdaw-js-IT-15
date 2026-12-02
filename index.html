@@ -5,33 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pensiunea La Fântâna Veche</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
-    <div id="calculatot">
+    <div id="calculator">
         <h1 id="title">🏡 Pensiunea La Fântâna Veche</h1>
         <p id="subtitle">Cât costă sejurul?</p>
 
         <label for="nightsInput">Nopți</label>
         <input type="text" id="nightsInput">
         <p class="error" id="nightsError">Între 1 și 14 nopți</p>
+        <label for="peopleInput">Persoane</label>
+        <input type="text" id="peopleInput">
+        <p class="error" id="peopleError">Între 1 și 8 persoane</p>
+        <button id="calculateBtn">Calculează</button>
+
+        <div id="result">
+            <p id="resultText"></p>
+            <p id="verdict"></p>
+        </div>
+        <button id="clearBtn">Șterge</button>
     </div>
-
-    <label for="peopleInput">Persoane</label>
-    <input type="text" id="peopleInput">
-    <p class="error" id="peopleError">Între 1 și 8 persoane</p>
-
-    <button id="calculateBtn">Calculează</button>
-
-    <div id="result">
-        <p id="resultText"></p>
-        <p id="verdict"></p>
-    </div>
-
-    <button id="clearBtn">Șterge</button>
-    </div>
-    
     <script src="js/app.js"></script>
 </body>
+
 </html>
